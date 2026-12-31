@@ -75,9 +75,9 @@ search.addEventListener("input", (e) => {
   update(newproducts);
 });
 // ===========================buy count===============================================
-const buy = document.querySelectorAll(".product-card__btn");
-buy.forEach((btn) => {
-  btn.addEventListener("click", () => {
+
+wrapper.addEventListener("click", (e) => {
+  if (e.target.classList.contains("product-card__btn")) {
     count.textContent++;
-  });
+  }
 });
